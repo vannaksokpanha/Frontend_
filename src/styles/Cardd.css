@@ -1,0 +1,139 @@
+.Cards {
+    display: flex;
+    gap: 20px;
+}
+
+.parentContainer {
+    width: 100%;
+}
+
+/* ── Compact Card ── */
+.CompactCard {
+    display: flex;
+    flex: 1;
+    height: 5.5rem;
+    border-radius: 0.5rem;
+    color: white;
+    position: relative;
+    cursor: pointer;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem;
+    transition: 0.25s ease;
+}
+
+.CompactCard:hover {
+    box-shadow: none !important;
+    transform: translateY(-2px); /* subtle lift */
+}
+
+/* ── Progress ── */
+.Progressbarr {
+    width: 40px;
+    height: 40px;
+}
+
+.CircularProgressbar {
+    width: 4.2rem !important;
+    overflow: visible;
+}
+
+.CircularProgressbar-path {
+    stroke: white !important;
+    stroke-width: 5px !important;
+    filter: drop-shadow(1px 1px 1px white);
+}
+
+.CircularProgressbar-trail {
+    display: none;
+}
+
+.CircularProgressbar-text {
+    fill: white;
+    font-size: 8px !important;
+}
+
+.Progressbarr span {
+    font-size: 9px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+}
+
+/* ── Details ── */
+.detail {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    height: 100%;
+}
+
+.detail svg {
+    width: 18px;
+    height: 18px;
+}
+
+.detail span:nth-child(2) {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.detail span:nth-child(3) {
+    font-size: 8px;
+    opacity: 0.8;
+}
+
+/* ── Expanded Card (FIXED CLEAN VERSION) ── */
+.ExpandedCard {
+    position: absolute;
+    width: 55%;
+    max-width: 480px;            /* prevent too wide */
+    height: auto;
+    max-height: 45vh;
+    z-index: 9;
+
+    left: 50%;                   /* center instead of weird offset */
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    border-radius: 0.6rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0.8rem;
+
+    /* CLEAN LOOK */
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.ExpandedCard > div > span:first-of-type {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+/* Chart */
+.Chart {
+    width: 100%;
+    height: 180px;   /* fixed height so chart doesn’t collapse */
+    margin: 5px 0;
+}
+
+/* Footer text */
+.ExpandedCard > div > span:last-of-type {
+    text-align: center;
+    font-size: 8px;
+    opacity: 0.8;
+    margin-top: 4px;
+}

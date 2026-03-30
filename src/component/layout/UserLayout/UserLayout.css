@@ -1,0 +1,43 @@
+/* ── User Layout ── */
+.user-layout-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(145deg, #ffe8c9 0%, #ffd1e5 45%, #dfe2ff 100%);
+  font-family: 'Inter', sans-serif;
+}
+
+.user-layout-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+/* Navbar */
+.navbar {
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  background: rgba(255, 245, 235, 0.7);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 200, 150, 0.35);
+}
+
+.navbar h1 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #3d2c1e;
+  margin: 0;
+}
+
+/* Footer */
+.footer {
+  padding: 1rem 2rem;
+  background: rgba(255, 233, 205, 0.5);
+  border-top: 1px solid rgba(255, 200, 150, 0.3);
+  text-align: center;
+  font-size: 13px;
+  color: #8a6a55;
+}
