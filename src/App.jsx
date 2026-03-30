@@ -85,7 +85,7 @@ function App() {
             </Route>
 
             {/* ADMIN */}
-            <Route element={<ProtectedRoute allowedRoles={['admin']} />}>
+            <Route>
               <Route path="/admin" element={<AdminLayout />}>
                 <Route index element={<Navigate to="dashboard" replace />} />
                 <Route path="dashboard" element={<AdminDashboard />} />
